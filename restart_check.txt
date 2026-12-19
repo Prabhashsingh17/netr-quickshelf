@@ -1,0 +1,3 @@
+2016 searches. Cached pages skipped. See dashboard for coverage.
+2016 searches. Cached pages skipped. See dashboard for coverage.
+PASS: 24 committed before kill, 48 after restart, 0 committed pages requested again.

@@ -1,0 +1,6 @@
+Chromium 158.0.8127.0
+PASS 320x640: chart, filters, reset, refresh, sort, answer, evidence, no page overflow or browser errors
+PASS 390x844: chart, filters, reset, refresh, sort, answer, evidence, no page overflow or browser errors
+PASS 768x1024: chart, filters, reset, refresh, sort, answer, evidence, no page overflow or browser errors
+PASS 1366x768: chart, filters, reset, refresh, sort, answer, evidence, no page overflow or browser errors
+PASS 1440x900: chart, filters, reset, refresh, sort, answer, evidence, no page overflow or browser errors

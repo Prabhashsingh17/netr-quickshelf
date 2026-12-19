@@ -1,0 +1,17 @@
+How did we do on protein bar this week? Offline keywords Peakfuel · protein bar · All stores · week
+Current 2026-11-08 to 2026-11-14 · 77/77 first screens measured (100.0% coverage); 72/77 searches complete; 0 missing first screens; 5 searches not complete. Organic share 35.71%. Ad share 2.6%. In stock 89.93%. 288 consistent stock samples.
+Prior 2026-11-01 to 2026-11-07 · 77/77 first screens measured (100.0% coverage); 77/77 searches complete; 0 missing first screens; 0 searches not complete. Organic share 41.77%. Ad share 7.79%. In stock 92.21%. 308 consistent stock samples.
+Organic visibility change: down 6.06 pp vs prior period.
+Sponsored visibility change: down 5.19 pp vs prior period.
+Stock availability change: down 2.28 pp vs prior period.
+PASS 35.71
+What was our sponsored share for oats this week? Offline keywords Peakfuel · oats · All stores · week
+Current 2026-11-08 to 2026-11-14 · 77/77 first screens measured (100.0% coverage); 72/77 searches complete; 0 missing first screens; 5 searches not complete. Ad share 5.19%.
+Prior 2026-11-01 to 2026-11-07 · 77/77 first screens measured (100.0% coverage); 77/77 searches complete; 0 missing first screens; 0 searches not complete. Ad share 7.79%.
+Sponsored visibility change: down 2.6 pp vs prior period.
+PASS 5.19
+What was our organic share for peanut butter this week? Offline keywords Peakfuel · peanut butter · All stores · week
+Current 2026-11-08 to 2026-11-14 · 77/77 first screens measured (100.0% coverage); 72/77 searches complete; 0 missing first screens; 5 searches not complete. Organic share 41.56%.
+Prior 2026-11-01 to 2026-11-07 · 77/77 first screens measured (100.0% coverage); 77/77 searches complete; 0 missing first screens; 0 searches not complete. Organic share 42.86%.
+Organic visibility change: down 1.3 pp vs prior period.
+PASS 41.56

@@ -1,0 +1,139 @@
+Validated pages 5602 Unattempted searches or continuations 0 Unresolved 55
+11 S01 2026-11-09 2 Server error '502 Bad Gateway'
+11 S02 2026-11-09 2 Server error '502 Bad Gateway'
+11 S04 2026-11-09 2 Server error '502 Bad Gateway'
+11 S05 2026-11-09 2 Server error '502 Bad Gateway'
+11 S06 2026-11-09 2 Server error '502 Bad Gateway'
+Merged store IDs {'S07': 'S03'}
+{
+  "current": {
+    "span": [
+      "2026-11-08",
+      "2026-11-14"
+    ],
+    "expected": 924,
+    "measured": 924,
+    "complete": 869,
+    "empty": 35,
+    "organic": 34.95,
+    "ads": 6.61,
+    "stock": 93.11,
+    "stock_samples": 2873,
+    "conflicts": 98,
+    "alerts": [
+      {
+        "store": "Whitefield",
+        "item": "Peakfuel Chocolate Protein Bar Small",
+        "days": 4
+      },
+      {
+        "store": "Jayanagar",
+        "item": "Peakfuel Chocolate Protein Bar Small",
+        "days": 4
+      },
+      {
+        "store": "Indiranagar",
+        "item": "Peakfuel Coffee Cookie Large",
+        "days": 3
+      },
+      {
+        "store": "Viman Nagar",
+        "item": "Peakfuel Berry Energy Bar Regular",
+        "days": 3
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Chocolate Whey Large",
+        "days": 2
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Honey Cookie Family",
+        "days": 2
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Almond Trail Mix Regular",
+        "days": 2
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Coffee Trail Mix Family",
+        "days": 2
+      }
+    ],
+    "rivals": {
+      "Brawn": 25.66,
+      "Cocobloom": 6.82,
+      "FitFolk": 4.5,
+      "Grainly": 11.23,
+      "Nutrova": 16.84,
+      "Peakfuel": 34.95
+    }
+  },
+  "prior": {
+    "span": [
+      "2026-11-01",
+      "2026-11-07"
+    ],
+    "expected": 924,
+    "measured": 924,
+    "complete": 924,
+    "empty": 35,
+    "organic": 37.04,
+    "ads": 7.84,
+    "stock": 93.49,
+    "stock_samples": 3057,
+    "conflicts": 138,
+    "alerts": [
+      {
+        "store": "Kothrud",
+        "item": "Peakfuel Classic Peanut Butter Small",
+        "days": 4
+      },
+      {
+        "store": "Hadapsar",
+        "item": "Peakfuel Almond Trail Mix Regular",
+        "days": 4
+      },
+      {
+        "store": "Wakad",
+        "item": "Peakfuel Classic Energy Bar Large",
+        "days": 4
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Almond Trail Mix Regular",
+        "days": 3
+      },
+      {
+        "store": "HSR Layout",
+        "item": "Peakfuel Honey Trail Mix Small",
+        "days": 3
+      },
+      {
+        "store": "Viman Nagar",
+        "item": "Peakfuel Almond Energy Bar Family",
+        "days": 3
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Honey Chocolate Large",
+        "days": 2
+      },
+      {
+        "store": "Koramangala",
+        "item": "Peakfuel Almond Energy Bar Family",
+        "days": 2
+      }
+    ],
+    "rivals": {
+      "Brawn": 24.78,
+      "Cocobloom": 5.51,
+      "FitFolk": 4.31,
+      "Grainly": 11.05,
+      "Nutrova": 17.3,
+      "Peakfuel": 37.04
+    }
+  }
+}

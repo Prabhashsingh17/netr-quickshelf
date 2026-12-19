@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="description" content="Peakfuel's QuickShelf retail visibility and availability dashboard.">
+  <title>Peakfuel | Netr QuickShelf</title>
+  <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="/" aria-label="Netr QuickShelf home">
+      <svg viewBox="0 0 36 36" role="img" aria-label="Netr">
+        <rect width="36" height="36" rx="10" fill="#123d35"/>
+        <path d="M10 25V11h3l10 9V11h3v14h-3l-10-9v9z" fill="#fff"/>
+      </svg>
+      <span>Netr <span class="wordmark-light">QuickShelf</span></span>
+    </a>
+    <div class="brand-identity">
+      <span class="brand-mark">PEAKFUEL</span>
+      <span class="brand-caption">Brand performance</span>
+    </div>
+    <div class="topbar-actions">
+      <div class="reporting-date">
+        <span class="eyebrow">REPORTING PERIOD</span>
+        <strong id="report-range">Loading dates…</strong>
+      </div>
+      <button class="button button-secondary refresh-button" id="refresh" type="button">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 9.2A6.6 6.6 0 0 0 4.7 6.5L3 8.2M3 4.2v4h4M3.5 10.8a6.6 6.6 0 0 0 11.8 2.7l1.7-1.7m0 4v-4h-4"/></svg>
+        <span>Refresh report</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="page-heading" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow heading-eyebrow">QUICK COMMERCE · INDIA</p>
+        <h1 id="page-title">Shelf performance</h1>
+        <p class="muted">A clear view of Peakfuel’s visibility and availability across observed first screens.</p>
+      </div>
+      <div class="coverage-status" id="coverage-status" role="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Loading data coverage…</span>
+      </div>
+    </section>
+
+    <section class="filter-panel" aria-label="Dashboard filters">
+      <div class="filter-heading">
+        <div>
+          <span class="eyebrow">DASHBOARD SCOPE</span>
+          <p>These filters update every dashboard view.</p>
+        </div>
+        <button class="text-button" id="reset-filters" type="button">Reset filters</button>
+      </div>
+      <div class="filter-controls">
+        <label>
+          <span>City</span>
+          <select id="city-filter" aria-label="Filter dashboard by city">
+            <option value="">All cities</option>
+          </select>
+        </label>
+        <label>
+          <span>Store</span>
+          <select id="store-filter" aria-label="Filter dashboard by store">
+            <option value="">All stores</option>
+          </select>
+        </label>
+        <label class="keyword-filter">
+          <span>Keyword</span>
+          <select id="keyword-filter" aria-label="Filter dashboard by keyword">
+            <option value="">All keywords</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="kpi-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="kpi-heading">Performance at a glance</h2>
+          <p class="muted">Current period compared with the previous period where available.</p>
+        </div>
+      </div>
+      <div class="metric-grid" id="metrics">
+        <article class="metric-card" data-metric="organic">
+          <div class="metric-topline">
+            <span class="metric-icon icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 17.5 9.2 12l3.5 3.2L20 7.5M14.7 7.5H20V13"/></svg>
+            </span>
+            <span class="metric-title">Organic visibility</span>
+            <button class="info" type="button" title="Peakfuel organic product slots divided by all observed organic slots, weighted by keyword search volume." aria-label="Calculation: Peakfuel organic product slots divided by all observed organic slots, weighted by keyword search volume.">i</button>
+          </div>
+          <strong class="metric-value">—</strong>
+          <div class="metric-comparison"><span class="metric-change">Change unavailable</span><span class="metric-prior">Prior —</span></div>
+          <p class="metric-note">Share of observed organic first-screen slots</p>
+        </article>
+        <article class="metric-card" data-metric="ads">
+          <div class="metric-topline">
+            <span class="metric-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16M6 4h12v16H6zM9 11h6M9 14h4"/></svg>
+            </span>
+            <span class="metric-title">Sponsored visibility</span>
+            <button class="info" type="button" title="Peakfuel sponsored product slots divided by all observed sponsored slots, weighted by keyword search volume." aria-label="Calculation: Peakfuel sponsored product slots divided by all observed sponsored slots, weighted by keyword search volume.">i</button>
+          </div>
+          <strong class="metric-value">—</strong>
+          <div class="metric-comparison"><span class="metric-change">Change unavailable</span><span class="metric-prior">Prior —</span></div>
+          <p class="metric-note">Share of observed sponsored first-screen slots</p>
+        </article>
+        <article class="metric-card" data-metric="stock">
+          <div class="metric-topline">
+            <span class="metric-icon icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5zM4.5 8.7 12 13l7.5-4.3M12 13v7"/></svg>
+            </span>
+            <span class="metric-title">Stock availability</span>
+            <button class="info" type="button" title="Consistent observed Peakfuel product/store/day samples in stock divided by all consistent samples. Conflicts are excluded." aria-label="Calculation: Consistent observed Peakfuel product/store/day samples in stock divided by all consistent samples. Conflicts are excluded.">i</button>
+          </div>
+          <strong class="metric-value">—</strong>
+          <div class="metric-comparison"><span class="metric-change">Change unavailable</span><span class="metric-prior">Prior —</span></div>
+          <p class="metric-note">Consistent observed product/store/day samples</p>
+        </article>
+        <article class="metric-card" data-metric="coverage">
+          <div class="metric-topline">
+            <span class="metric-icon icon-purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5M12 7v5l3.5 2M16 3.5h4.5V8"/></svg>
+            </span>
+            <span class="metric-title">Data coverage</span>
+            <button class="info" type="button" title="Measured first screens divided by expected store, keyword, and day searches. This does not imply that later pages are complete." aria-label="Calculation: Measured first screens divided by expected store, keyword, and day searches. This does not imply that later pages are complete.">i</button>
+          </div>
+          <strong class="metric-value">—</strong>
+          <div class="metric-comparison"><span class="metric-change">Change unavailable</span><span class="metric-prior">Prior —</span></div>
+          <p class="metric-note">Measured first screens / expected searches</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel insights-panel" aria-labelledby="insights-heading">
+      <div class="panel-heading">
+        <div class="heading-with-icon">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3.5 14.5 9l6 1-4.5 4.2 1.1 6-5.1-2.9-5.1 2.9 1.1-6L3.5 10l6-1z"/></svg>
+          </span>
+          <div><h2 id="insights-heading">Executive summary</h2><p class="muted">Changes and data issues observed in the selected scope.</p></div>
+        </div>
+      </div>
+      <ul class="insight-list" id="insights" aria-live="polite">
+        <li class="insight-item"><span class="insight-mark"></span><span>Loading observed changes…</span></li>
+      </ul>
+    </section>
+
+    <div class="analysis-grid">
+      <section class="panel chart-panel" aria-labelledby="trend-heading">
+        <div class="panel-heading">
+          <div><h2 id="trend-heading">Visibility trend</h2><p class="muted">Daily share of observed first-screen slots</p></div>
+          <span class="period-tag">14 days</span>
+        </div>
+        <div class="chart-legend" id="trend-legend"></div>
+        <div class="chart-wrap" id="trend-chart" role="img" aria-label="Daily organic visibility trend">
+          <p class="empty-state">Loading trend observations…</p>
+        </div>
+        <p class="chart-footnote">Gaps indicate days with no measured visibility. Values are not inferred.</p>
+      </section>
+
+      <section class="panel chart-panel competitor-panel" aria-labelledby="competitor-heading">
+        <div class="panel-heading">
+          <div><h2 id="competitor-heading">Competitor visibility</h2><p class="muted">Organic share in the current period</p></div>
+        </div>
+        <div class="competitor-chart" id="competitor-chart" aria-live="polite">
+          <p class="empty-state">Loading competitor shares…</p>
+        </div>
+        <p class="chart-footnote">Share of observed organic slots; sorted highest to lowest.</p>
+      </section>
+    </div>
+
+    <section class="panel table-panel" aria-labelledby="keyword-heading">
+      <div class="panel-heading table-heading">
+        <div><h2 id="keyword-heading">Keyword performance</h2><p class="muted">Compare visibility and observed coverage by search term.</p></div>
+        <span class="table-hint">Select a column heading to sort</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr>
+            <th scope="col"><button class="sort-button" data-sort="keyword" type="button">Keyword <span aria-hidden="true"></span></button></th>
+            <th scope="col"><button class="sort-button" data-sort="previous" type="button">Previous visibility <span aria-hidden="true"></span></button></th>
+            <th scope="col"><button class="sort-button" data-sort="current" type="button">Current visibility <span aria-hidden="true"></span></button></th>
+            <th scope="col"><button class="sort-button" data-sort="change" type="button">Change <span aria-hidden="true"></span></button></th>
+            <th scope="col"><button class="sort-button" data-sort="coverage" type="button">Coverage <span aria-hidden="true"></span></button></th>
+            <th scope="col">Trend</th>
+          </tr></thead>
+          <tbody id="keyword-rows"><tr><td colspan="6" class="empty-state">Loading keyword performance…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="lower-grid">
+      <section class="panel inventory-panel" aria-labelledby="inventory-heading">
+        <div class="panel-heading">
+          <div class="heading-with-icon">
+            <span class="section-icon section-icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5 21 20H3zM12 9v5m0 2.5v.1"/></svg>
+            </span>
+            <div><h2 id="inventory-heading">Inventory alerts</h2><p class="muted">Observed Peakfuel stockouts in the current period.</p></div>
+          </div>
+        </div>
+        <div class="inventory-list" id="inventory-alerts"><p class="empty-state">Loading observed stock alerts…</p></div>
+      </section>
+
+      <section class="panel quality-panel" aria-labelledby="quality-heading">
+        <div class="panel-heading">
+          <div class="heading-with-icon">
+            <span class="section-icon section-icon-purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h10M4 15h7M17 13v7m-3.5-3.5h7"/></svg>
+            </span>
+            <div><h2 id="quality-heading">Data quality</h2><p class="muted">What was and wasn’t observed.</p></div>
+          </div>
+        </div>
+        <dl class="quality-list" id="quality-stats">
+          <div><dt>Expected searches</dt><dd>—</dd></div>
+          <div><dt>Measured first screens</dt><dd>—</dd></div>
+          <div><dt>Complete searches</dt><dd>—</dd></div>
+          <div><dt>Missing first screens</dt><dd>—</dd></div>
+          <div><dt>Conflicting stock observations</dt><dd>—</dd></div>
+          <div><dt>Merged duplicate stores</dt><dd>—</dd></div>
+        </dl>
+        <p class="quality-note">Missing or incomplete observations are not zero performance. Conflicting stock samples are excluded from availability.</p>
+      </section>
+    </div>
+
+    <section class="panel assistant-panel" aria-labelledby="assistant-heading">
+      <div class="panel-heading assistant-heading">
+        <div class="heading-with-icon">
+          <span class="assistant-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3.5v3m0 11v3M3.5 12h3m11 0h3M6 6l2.1 2.1m7.8 7.8L18 18m0-12-2.1 2.1m-7.8 7.8L6 18M12 8.5l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg>
+          </span>
+          <div><h2 id="assistant-heading">Ask Peakfuel</h2><p class="muted">Ask about observed visibility, availability, competitors, or coverage.</p></div>
+        </div>
+        <span class="mode-badge" id="assistant-mode">Mode shown with each answer</span>
+      </div>
+      <p class="scope-note"><strong>Independent question scope:</strong> answers use the filters understood from your question, not the dashboard selectors above. Check the scope shown on each response.</p>
+      <div class="suggestions" aria-label="Suggested questions">
+        <button type="button" class="suggestion" data-question="How did we perform on protein bar this week?">How did we perform on protein bar this week?</button>
+        <button type="button" class="suggestion" data-question="Which competitor gained the most organic visibility?">Which competitor gained the most organic visibility?</button>
+        <button type="button" class="suggestion" data-question="Which products are out of stock?">Which products are out of stock?</button>
+        <button type="button" class="suggestion" data-question="How complete is our data?">How complete is our data?</button>
+        <button type="button" class="suggestion" data-question="What was our sponsored visibility this week?">What was our sponsored visibility this week?</button>
+      </div>
+      <div class="conversation" id="conversation" aria-live="polite" aria-relevant="additions text">
+        <div class="chat-message assistant-message">
+          <span class="message-avatar" aria-hidden="true">P</span>
+          <div class="message-content"><span class="message-label">Peakfuel assistant</span><p>Choose a suggested question or ask about the data. Answers are calculated from the available QuickShelf observations.</p></div>
+        </div>
+      </div>
+      <form class="question-form" id="question-form">
+        <label class="visually-hidden" for="question">Ask a question about Peakfuel performance</label>
+        <input id="question" name="question" type="text" maxlength="500" required autocomplete="off" placeholder="Ask about visibility, stock, competitors, or coverage…">
+        <button class="button button-primary" id="ask-button" type="submit">
+          <span>Ask question</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg>
+        </button>
+      </form>
+      <p class="assistant-footnote">Offline keyword mode is rule-based and limited. Gemini or OpenAI mode is shown only after a successful provider response.</p>
+    </section>
+
+    <footer class="footer-note">QuickShelf visibility reflects the observed first-screen listings in this reporting dataset; it is not a measure of sales or total market share.</footer>
+  </main>
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>

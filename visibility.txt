@@ -1,0 +1,23 @@
+1317 observations. 1317 unknown sponsorship values.
+Top 8 across 3 localities
+chips Yoga Bar 0 of 24 | leaders [("Lay's", 21), ('Uncle Chipps', 3)]
+cold coffee Yoga Bar 0 of 24 | leaders [('Nescafe', 6), ('Bru', 5), ("Cavin's", 5)]
+dark chocolate Yoga Bar 0 of 24 | leaders [('Amul', 12), ('Bournville', 9), ("Hershey's", 3)]
+energy drink Yoga Bar 0 of 24 | leaders [('HELL Energy Drink', 9), ('Monster', 6), ('Gatorade', 6)]
+greek yogurt Yoga Bar 0 of 24 | leaders [('Milky Mist', 14), ('Epigamia', 8), ('Amul', 2)]
+ice cream Yoga Bar 0 of 24 | leaders [('Dairy Day', 12), ('Amul', 9), ('Hangyo', 3)]
+muesli Yoga Bar 8 of 24 | leaders [("Kellogg's", 11), ('Yoga Bar', 8), ('Saffola Foods', 5)]
+paneer Yoga Bar 0 of 24 | leaders [('Nandini', 6), ('Milky Mist', 6), ('Amul', 3)]
+peanut butter Yoga Bar 0 of 24 | leaders [('MyFitness', 9), ('Sundrop', 6), ('Pintola', 6)]
+protein bar Yoga Bar 13 of 24 | leaders [('Yoga Bar', 13), ('Max Protein', 6), ('Superyou', 5)]
+Top 20 across 3 localities
+chips Yoga Bar 0 of 60 | leaders [("Lay's", 30), ('Bingo!', 11), ('Uncle Chipps', 10)]
+cold coffee Yoga Bar 0 of 60 | leaders [('Bru', 12), ('Nescafe', 8), ('Sleepy Owl', 8)]
+dark chocolate Yoga Bar 0 of 60 | leaders [('Bournville', 24), ('Amul', 18), ("Hershey's", 9)]
+energy drink Yoga Bar 0 of 60 | leaders [('HELL Energy Drink', 14), ('Gatorade', 12), ('Red Bull', 10)]
+greek yogurt Yoga Bar 0 of 60 | leaders [('Milky Mist', 23), ('Epigamia', 17), ('Country Delight', 9)]
+ice cream Yoga Bar 0 of 60 | leaders [('Amul', 21), ('Dairy Day', 18), ('Hangyo', 9)]
+muesli Yoga Bar 25 of 60 | leaders [('Yoga Bar', 25), ("Kellogg's", 18), ('Saffola Foods', 5)]
+paneer Yoga Bar 0 of 60 | leaders [('Milky Mist', 12), ('Nandini', 11), ('Amul', 6)]
+peanut butter Yoga Bar 0 of 60 | leaders [('Pintola', 18), ('MyFitness', 15), ('Disano', 10)]
+protein bar Yoga Bar 32 of 60 | leaders [('Yoga Bar', 32), ('Max Protein', 18), ('Superyou', 8)]

@@ -1,0 +1,5 @@
+PASS koramangala-protein-bar.json 30 rows across eight fields
+PASS whitefield-protein-bar.json 30 rows across eight fields
+PASS yelahanka-protein-bar.json 30 rows across eight fields
+Observed per-product source signals: {('is_fly_wheel_ad', False): 90}
+The Flywheel flag does not resolve general sponsorship.

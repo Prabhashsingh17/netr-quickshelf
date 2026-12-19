@@ -1,0 +1,21 @@
+01 OK | How did we do on protein bar this week?
+02 OK | What was our organic share for peanut butter last week?
+03 OK | Show sponsored share for oats today
+04 OK | How much paid visibility did we get for whey protein in Pune?
+05 OK | What's our in-stock rate for dark chocolate in Bengaluru?
+06 OK | Any stockouts in Whitefield for protein bars?
+07 OK | What is our organic share in Bangalore for oats?
+08 OK | How complete is our data over 14 days?
+09 OK | Which searches are incomplete in Pune?
+10 OK | Compare cities for muesli
+11 OK | Compare stores in Pune for granola
+12 OK | Which keywords lost the most organic visibility?
+13 OK | Which competitors gained the most organic visibility?
+14 OK | What is our ad share for trail mix?
+15 OK | Show organic share for oats yesterday
+16 OK | What was our organic share in Mumbai?
+17 OK | What was our revenue from protein bar?
+18 OK | Why did our organic share change?
+19 OK | Show our visibility for store S99
+20 OK | What is our visibility for oats and peanut butter?
+20/20 passed (offline classifier and local SQLite fixture)
